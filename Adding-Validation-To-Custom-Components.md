@@ -2,13 +2,13 @@
 ## Import the mixin
 
 ```js
-export default {
+<script>
   import validationMixIn from '../../mixins/validation'
-
-  name: 'b-',
-  // Optional parameter is pipe separated list of DOM Events to validate on.  
-  // Defaults to 'blur|input' 
-  mixins: [validationMixIn()],
+  export default {
+     name: 'b-',
+     // Optional parameter is pipe separated list of DOM Events to validate on.  
+     // Defaults to 'blur|input' 
+     mixins: [validationMixIn()],
 ```
 ## Bind the validation attributes to the element.
 
